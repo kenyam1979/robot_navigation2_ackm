@@ -3,7 +3,7 @@ from glob import glob
 
 from setuptools import find_packages, setup
 
-package_name = 'robot_navigation'
+package_name = 'robot_navigation2_ackm'
 
 
 data_files = []

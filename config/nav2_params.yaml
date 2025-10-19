@@ -1,3 +1,8 @@
+# Todo on 20251019:
+# Change planer for ackermann. Smac Hybrid-A* Planner
+# Change controller for ackermann. MPPI Controller
+# please refer to: https://docs.nav2.org/tuning/index.html#planner-plugin-selection
+
 amcl:
   ros__parameters:
     use_sim_time: True
