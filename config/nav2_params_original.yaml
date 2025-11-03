@@ -108,7 +108,7 @@ controller_server:
       vx_std: 0.2
       vy_std: 0.2
       wz_std: 0.4
-      vx_max: 0.27  # Updated on 20251026 - Max apporox 10km/hr
+      vx_max: 5.4  # Updated on 20251026 - Max apporox 10km/hr
       vx_min: 0.0   # Updated on 20251026 - No backward movement
       vy_max: 0.5
       wz_max: 1.9
