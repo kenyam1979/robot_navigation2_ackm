@@ -26,14 +26,7 @@ This package includes Nav2 launch files and configuration for the TT02 Ackermann
 
 ## Run
 
-In the `sim` container, start the TT02 simulation:
-
-```bash
-source /workspace/install/setup.bash
-ros2 launch robot_description2_ackm test_ign.launch.py
-```
-
-In a second terminal in the same container, start Nav2:
+In the `sim` container, start Nav2:
 
 ```bash
 source /workspace/install/setup.bash
