@@ -47,7 +47,7 @@ def generate_launch_description():
 #        'route_server',
         'behavior_server',
         'velocity_smoother',
-#        'collision_monitor',
+        'collision_monitor',
         'bt_navigator',
         'waypoint_follower',
     ]
